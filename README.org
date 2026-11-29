@@ -7,10 +7,10 @@
 
 #+begin_export html
 <p align="center">
-  <img src="https://jointhefreeworld.org/ggg/dist/scheme-guile.svg" alt="Guile Scheme" />
-  <img src="https://jointhefreeworld.org/ggg/dist/gnu-guix.svg" alt="GNU Guix" />
-  <img src="https://jointhefreeworld.org/ggg/dist/maak.svg" alt="maak" />
-  <img src="https://jointhefreeworld.org/ggg/dist/license-mit.svg" alt="MIT" />
+  <img src="./badges/scheme-guile.svg" alt="Scheme Guile" />
+  <img src="./badges/gnu-guix.svg" alt="GNU Guix" />
+  <img src="./badges/maak.svg" alt="maak" />
+  <img src="./badges/license-mit.svg" alt="MIT license" />
 </p>
 #+end_export
 

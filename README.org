@@ -5,24 +5,11 @@
 #+language: en
 #+options: toc:nil num:nil
 
-#+begin_export html
-<p align="center">
-  <img src="./badges/scheme-guile.svg" alt="Scheme Guile" />
-  <img src="./badges/gnu-guix.svg" alt="GNU Guix" />
-  <img src="./badges/maak.svg" alt="maak" />
-  <img src="./badges/license-mit.svg" alt="MIT license" />
-</p>
-#+end_export
+## My new VPS GNU/Linux server with Lisp: https://github.com/jjba23/heks-vps
 
-#+attr_html: :width 160 :alt wolk-jjba logo
-[[file:logo.svg]]
-
-- 📖 *API reference:* [[https://jointhefreeworld.org/api-docs/wolk-jjba/index.html][Wolk JJBA API reference]]
+wolk-jjba is archived :warning:
 
 /A Lisp machine for the 21st century, a server and my own cloud/
-
-#+attr_html: :width 100%
-[[file:screenshots/demo.gif]]
 
 #+begin_quote
 A tour of the dashboards this repository provisions: request rate and
